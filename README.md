@@ -63,8 +63,7 @@ Sempre evoluindo e aprendendo coisas novas 🌱
 
 <p align="center">
   ✨ "Pequenos códigos, grandes sonhos" 💗
-## ✨ Final (animação criativa)
-
+ ✨ 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8A5C2,50:FFC0CB,100:FDE2E4&height=140&section=footer&text=Obrigada+por+visitar+💗&fontSize=22&fontColor=ffffff&animation=twinkling&fontAlignY=75"/>
 </p>
